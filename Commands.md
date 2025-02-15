@@ -3,6 +3,7 @@
 
 TCE Commands required op since it use `/function` to run commands
 
+
 ## Enable
 `/function tce:on`
 
@@ -53,6 +54,10 @@ Get activeness status of TCE.<br>
 
 TCE gamerules (clickable)<br>
 ![](https://github.com/user-attachments/assets/c4658de4-c9fe-40e1-81fd-6ddbb8d61559)
+
+## Help
+`/function tce:help`<br>
+Get some help
 
 
 
