@@ -9,7 +9,7 @@ TCE Commands required op since it use `/function` to run commands
 Enable + Setup main datapack system
 
 ## Disable
-`/function tce:on`
+`/function tce:off`
 
 Disable main datapack system
 
@@ -35,4 +35,24 @@ Kill a nearest vehicle from player's position in radius of `killNearDistance`
 
  - all<br>
 Kill all loaded vehicles
+
+## Info
+`/function tce:info`
+
+Get information about data and resource pack version.<br>
+![](https://github.com/user-attachments/assets/d289d358-107c-48af-9ae4-1d75593fe69d)
+
+## Status
+`/function tce:status`
+
+Get activeness status of TCE.<br>
+![](https://github.com/user-attachments/assets/83ff936d-e8d3-4a4d-93b8-963bdc6d44b0)
+
+## Config
+`/function tce:config`
+
+TCE gamerules (clickable)<br>
+![](https://github.com/user-attachments/assets/c4658de4-c9fe-40e1-81fd-6ddbb8d61559)
+
+
 
