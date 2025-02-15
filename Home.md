@@ -1,4 +1,9 @@
 # Introduction
+
+<br><div align="left">
+  <img src="https://github.com/user-attachments/assets/0d12038a-2396-485c-a3e3-cbdae66f482e" width="300">
+</div><br><br>
+
 Welcome to TCE (or The Car Engine, orignally (un)known as The's Car Engine)
 
 This datapack adds _customizable_ vehicles to vanilla Minecraft. It is designed to be _lightweight_ and multiplayer-friendly.
