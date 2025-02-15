@@ -4,10 +4,13 @@
 TCE Commands required op since it use `/function` to run commands
 
 ## give
-`/function tce:give/...`
+`/function tce:give/...`<arg>
+arg:<br>
+ test<br>
+ test2
 
-Will give the vehicle as an item to the player.<br>
-Example: `/function tce:give/sedan`
+
+Add a TCE item to the player's inventory.
 
 ## summon
 info....
