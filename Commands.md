@@ -5,9 +5,11 @@ TCE Commands required op since it use `/function` to run commands
 
 ## give
 `/function tce:give/...`
+
+Items List (indev 1.0.0)
 | Vehicles | Items |
 |:---:|:--:|
-|chestler-lr (1.0.0 Indev)|spray_can|
+|chestler-lr|spray_can|
 |kangtumes90s|relocator|
 |pickup-double-cab|
 |sedan|
