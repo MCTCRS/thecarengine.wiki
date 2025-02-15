@@ -27,3 +27,6 @@ Open Minecraft and run `/reload` to activate the datapack.
 Copy the same `.zip` file.<br>
 Move it to your resourcepacks folder: `.minecraft/resourcepacks/`<br>
 In Minecraft, go to Settings → Resource Packs and enable TCE.
+
+# How to use
+see [test_link_text](test_url)
