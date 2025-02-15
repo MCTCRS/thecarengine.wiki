@@ -3,6 +3,10 @@
 
 TCE Commands required op since it use `/function` to run commands
 
+## Shortcut book
+`/function tce:`<br>
+Get a very handy command book
+
 
 ## Enable
 `/function tce:on`
