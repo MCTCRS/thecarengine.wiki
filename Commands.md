@@ -15,12 +15,18 @@ Items List (indev 1.0.3)
 |sedan|
 
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9d413fa1-db1a-422f-b8f5-a18e4d81c0c8" width="300">
+</div>
+
+
+
+
 Add a TCE item to the player's inventory.
 
 Example:
 
-
-      `test`
+    /function tce:give/sedan
 
 ## summon
 info....
