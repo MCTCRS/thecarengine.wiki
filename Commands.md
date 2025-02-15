@@ -4,7 +4,7 @@
 TCE Commands required op since it use `/function` to run commands
 
 ## give
-info....
+`/function tce:give/...`
 
 ## summon
 info....
