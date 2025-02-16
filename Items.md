@@ -22,16 +22,16 @@ run:  `/function tce:give/relocator` OR<br>
 
 
 ## Spray Can
-![ezgif-7950341d422394](https://github.com/user-attachments/assets/d12c79b1-fff9-4719-8549-ea8aa96ece3b)
+![spray_can_rgb](https://github.com/user-attachments/assets/d12c79b1-fff9-4719-8549-ea8aa96ece3b)
 
-![image](https://github.com/user-attachments/assets/5fc579ea-8011-4ddd-a36c-fa2b6cd585c5)
+![spray_can_tooltip](https://github.com/user-attachments/assets/5fc579ea-8011-4ddd-a36c-fa2b6cd585c5)
 
 
 
 
 
 The **Spray Can** is an item used to dye individual part of the vehicle, as specified in its [vehicle settings](test).<br>
-<img src="https://github.com/user-attachments/assets/7717c11b-b784-4c89-b974-1fabf35e1a8f" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/4cf5ddab-b27e-4c43-b03c-3864747e365d" width="300" style="image-rendering: pixelated;">
 
 
 
