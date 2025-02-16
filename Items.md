@@ -108,4 +108,4 @@ Item: `/function tce:give/sedan`<br>
 Summon: `/function tce:give/sedan`
 
 
-
+[![Wiki](https://img.shields.io/badge/logo=github&logoColor=white)](https://discord.gg/example)
