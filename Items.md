@@ -55,7 +55,7 @@ run:  `/function tce:give/spray_can` OR<br>
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, It is the **first** proper car created and ridable using TCE
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
 
 Item: `/function tce:give/chestler-lr`<br>
 Summon: `/function tce:give/chestler-lr`
@@ -67,7 +67,7 @@ Summon: `/function tce:give/chestler-lr`
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by Shillinggg (very fat ouan black buam tui stinky), a TCE Team member
+Created by [Shillinggg](www.youtube.com/@shillinggg), mainly using [Axiom](https://axiom.moulberry.com) a TCE Team member
 
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
