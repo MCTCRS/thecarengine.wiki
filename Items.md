@@ -49,6 +49,32 @@ run:  `/function tce:give/spray_can` OR<br>
 
 
 # Vehicle Items
+## Chestler-LR
+<img src="https://github.com/user-attachments/assets/ec96c2dc-b043-4d86-b79e-d8b9b33a21b1" width="300" style="image-rendering: pixelated;">
+
+**Type:** Full Display Entitiy<br>
+This car has no dyable part.
+
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, It is the **first** proper car created and ridable using TCE
+
+Item: `/function tce:give/chestler-lr`<br>
+Summon: `/function tce:give/chestler-lr`
+
+
+## Kangtumes 90s
+<img src="https://github.com/user-attachments/assets/a8ee3f8c-ffc9-4b60-994c-31f93607c137" width="300" style="image-rendering: pixelated;">
+
+**Type:** Full Display Entitiy<br>
+This car has no dyable part.
+
+Created by Shillinggg (very แก่อ้วน), a TCE Team member
+
+
+
+
+Item: `/function tce:give/kangtumes90s`<br>
+Summon: `/function tce:give/kangtumes90s`
+
 
 
 
