@@ -22,9 +22,7 @@ run:  `/function tce:give/relocator` OR<br>
 
 
 ## Spray Can
-![spray_can_rgb](https://github.com/user-attachments/assets/d12c79b1-fff9-4719-8549-ea8aa96ece3b)
-
-![spray_can_tooltip](https://github.com/user-attachments/assets/5fc579ea-8011-4ddd-a36c-fa2b6cd585c5)
+![spray_can_rgb](https://github.com/user-attachments/assets/d12c79b1-fff9-4719-8549-ea8aa96ece3b) ![spray_can_tooltip](https://github.com/user-attachments/assets/5fc579ea-8011-4ddd-a36c-fa2b6cd585c5)
 
 
 
