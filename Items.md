@@ -67,7 +67,7 @@ Summon: `/function tce:give/chestler-lr`
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by Shillinggg (very ป่องเหม็นดำเน่าขี้เหม็นขี้ดำขี้ตุ่ยไข่ห้อยโตงเตงกางเกงเป้าขาดเยี่ยวราดรดต้นไม้นานตายข้างโถส้วมบวมไม่หยุดฉุดไม่อยู่), a TCE Team member
+Created by Shillinggg (very ป่องเหม็นดำเน่าขี้เหม็นขี้ดำขี้ตุ่ยไข่ห้อยโตงเตงกางเกงเป้าขาดเยี่ยวราดรดต้นไม้นอนตายข้างโถส้วมบวมไม่หยุดฉุดไม่อยู่), a TCE Team member
 
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
