@@ -67,7 +67,7 @@ Summon: `/function tce:give/chestler-lr`
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by [Shillinggg](www.youtube.com/@shillinggg), mainly using [Axiom](https://axiom.moulberry.com) a TCE Team member
+Created by [Shillinggg](https://www.youtube.com/@shillinggg), mainly using [Axiom](https://axiom.moulberry.com) a TCE Team member
 
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
