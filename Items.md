@@ -50,7 +50,7 @@ run:  `/function tce:give/spray_can` OR<br>
 
 # Vehicle Items
 ## Chestler-LR
-<img src="https://github.com/user-attachments/assets/ec96c2dc-b043-4d86-b79e-d8b9b33a21b1" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;">
 
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
@@ -62,7 +62,7 @@ Summon: `/function tce:give/chestler-lr`
 
 
 ## Kangtumes 90s
-<img src="https://github.com/user-attachments/assets/a8ee3f8c-ffc9-4b60-994c-31f93607c137" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;">
 
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
@@ -75,7 +75,7 @@ Summon: `/function tce:give/kangtumes90s`
 
 
 ## Pickup (Double Cab)
-<img src="https://github.com/user-attachments/assets/bcc7fb59-46a6-4e21-ae60-0e5e921927fd" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/acb951cf-2b89-4a25-9914-a2873c04d89a" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
 This car has 5 dyable parts (body, wheels)
@@ -94,8 +94,7 @@ Summon: `/function tce:give/chestler-pickup`
 
 
 ## Sedan
-<img src="https://github.com/user-attachments/assets/cc596756-e3ee-43eb-9f88-e20887512dff" width="300" style="image-rendering: pixelated;">
-
+<img src="https://github.com/user-attachments/assets/229a7e64-af4f-46fa-8a24-f4dd8b410d12" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
 **Added In:** 1.0.5-indev<br>
