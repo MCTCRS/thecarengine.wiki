@@ -67,7 +67,7 @@ Summon: `/function tce:give/chestler-lr`
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by Shillinggg, a TCE Team member
+Created by Shillinggg (very fat ouan black buam tui stinky), a TCE Team member
 
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
@@ -101,7 +101,7 @@ Summon: `/function tce:give/chestler-pickup`
 **Added In:** 1.0.5-indev<br>
 This car has 5 dyable parts (body, wheels)
 
-Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) (very ป่องเหม็นดำเน่าขี้เหม็นขี้ดำขี้ตุ่ยไข่ห้อยโตงเตงกางเกงเป้าขาดเยี่ยวราดรดต้นไม้นอนตายข้างโถส้วมบวมไม่หยุดฉุดไม่อยู่จู๋ก็สั้นขยันซักดิ๊กขยันซักกึ๋ยขยันดิ้นดึ๋ยทำตัวกึ๋ยๆไปวันๆ) using [BlockBench](https://www.blockbench.net).
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net).
 
 
 Item: `/function tce:give/sedan`<br>
