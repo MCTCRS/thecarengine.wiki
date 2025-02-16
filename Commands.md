@@ -11,14 +11,17 @@ Get a very handy command book
 ## Enable
 `/function tce:on`
 
-Enable + Setup main datapack system
+Enable + Setup main datapack system, this is required to use any system or items of this datapack.
 
 ## Disable
 `/function tce:off`
 
 Disable main datapack system
 
-![](https://github.com/user-attachments/assets/cd37dbad-7d70-4f1b-922d-dd013392a6f4)
+![](https://github.com/user-attachments/assets/cd37dbad-7d70-4f1b-922d-dd013392a6f4)<br>
+(basically uninstall the datapack)
+This will remove all scoreboards, vehicles
+
 
 
 ## Give Item
