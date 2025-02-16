@@ -2,20 +2,24 @@ TCE has several items came with it
 
 
 # Non Vehicle Items
+## Vehicle Relocator  
 
-## Relocator
-![image](https://github.com/user-attachments/assets/df1961c2-8810-440f-9f81-8dff503ec173)
-
-
+  <img src="https://github.com/user-attachments/assets/df1961c2-8810-440f-9f81-8dff503ec173" width="300" style="image-rendering: pixelated;">
 
 
-This item can be used on any vehicle interaction part, this will 'pick' the vehicle as an item specified in [vehicle's settings](test).<br>
-This Item behavior can be effected by some gamerules:
-[dropCarItemToInventory](test),
-[allowRelocatorWhileRiding](test2)
+The **Vehicle Relocator** is an item used to pick up a vehicle as an item, as specified in its [vehicle settings](test).  
 
-**Getting the item**<br>
-Through TCE Command: `/function tce:give/relocator`
+### Affected Gamerules  
+The behavior of the Relocator is influenced by the following gamerules:  
+- **[dropCarItemToInventory](test)** – Determines if the vehicle item is placed directly into the player's inventory.  
+- **[allowRelocatorWhileRiding](test2)** – Specifies whether the Relocator can be used while the player is riding a vehicle.  
 
-Through crafting:<br>
-![image](https://github.com/user-attachments/assets/6d414c01-5370-4650-9840-135bdef4eaa9)
+### Obtaining the Relocator  
+#### Via Command  
+To obtain the Relocator using a command, run:  `/function tce:give/relocator`
+#### Crafting Recipe
+<img src="https://github.com/user-attachments/assets/6d414c01-5370-4650-9840-135bdef4eaa9" width="300" style="image-rendering: pixelated;">
+
+
+
+
