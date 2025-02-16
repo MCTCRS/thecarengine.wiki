@@ -67,7 +67,7 @@ Summon: `/function tce:give/chestler-lr`
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
 
-Created by Shillinggg (very แก่อ้วน), a TCE Team member
+Created by Shillinggg (very หล่อถึ่ง), a TCE Team member
 
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
@@ -81,7 +81,7 @@ Summon: `/function tce:give/kangtumes90s`
 This car has 5 dyable parts (body, wheels)
 
 originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
-Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) (very ป่องเหม็นดำเน่าขี้เหม็นขี้ดำขี้ตุ่ยไข่ห้อยโตงเตงกางเกงเป้าขาดเยี่ยวราดรดต้นไม้นานตายข้างโถส้วมบวมไม่หยุดฉุดไม่อยู่) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
 
 Item: `/function tce:give/pickup-double-cab`<br>
 Summon: `/function tce:give/pickup-double-cab`
