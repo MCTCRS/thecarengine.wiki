@@ -97,9 +97,8 @@ Summon: `/function tce:give/chestler-pickup`
 <img src="https://github.com/user-attachments/assets/cc596756-e3ee-43eb-9f88-e20887512dff" width="300" style="image-rendering: pixelated;">
 
 
-**Type:** Resource Pack
-
-**Added In:** 1.0.5-indev
+**Type:** Resource Pack<br>
+**Added In:** 1.0.5-indev<br>
 This car has 5 dyable parts (body, wheels)
 
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net).
