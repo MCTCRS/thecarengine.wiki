@@ -69,12 +69,44 @@ This car has no dyable part.
 
 Created by Shillinggg (very แก่อ้วน), a TCE Team member
 
-
-
-
 Item: `/function tce:give/kangtumes90s`<br>
 Summon: `/function tce:give/kangtumes90s`
 
+
+
+## Pickup (Double Cab)
+<img src="https://github.com/user-attachments/assets/bcc7fb59-46a6-4e21-ae60-0e5e921927fd" width="300" style="image-rendering: pixelated;">
+
+**Type:** Resource Pack<br>
+This car has 5 dyable parts (body, wheels)
+
+originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
+
+Item: `/function tce:give/pickup-double-cab`<br>
+Summon: `/function tce:give/pickup-double-cab`
+
+If that dosen't work for you, try:
+
+Item: `/function tce:give/chestler-pickup`<br>
+Summon: `/function tce:give/chestler-pickup`
+
+
+
+## Sedan
+<img src="https://github.com/user-attachments/assets/cc596756-e3ee-43eb-9f88-e20887512dff" width="300" style="image-rendering: pixelated;">
+
+
+**Type:** Resource Pack
+
+**Added In:** 1.0.5-indev
+This car has 5 dyable parts (body, wheels)
+
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net).
+
+
+Item: `/function tce:give/sedan`<br>
+Summon: `/function tce:give/sedan`
 
 
 
