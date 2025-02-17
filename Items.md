@@ -57,7 +57,7 @@ originally known as "chestler-v6"
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
 
 Item: `/function tce:give/chestler-lr`<br>
-Summon: `/function tce:give/chestler-lr`
+Summon: `/function tce:summon/chestler-lr`
 
 
 ## Kangtumes 90s
@@ -69,7 +69,7 @@ This car has no dyable part.
 Created by [Shillinggg](https://www.youtube.com/@shillinggg), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com).
 
 Item: `/function tce:give/kangtumes90s`<br>
-Summon: `/function tce:give/kangtumes90s`
+Summon: `/function tce:summon/kangtumes90s`
 
 
 
@@ -79,16 +79,16 @@ Summon: `/function tce:give/kangtumes90s`
 **Type:** Resource Pack<br>
 This car has 5 dyable parts (body, wheels)
 
-originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
+Originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
 
 Item: `/function tce:give/pickup-double-cab`<br>
-Summon: `/function tce:give/pickup-double-cab`
+Summon: `/function tce:summon/pickup-double-cab`
 
 If that dosen't work for you, try:
 
 Item: `/function tce:give/chestler-pickup`<br>
-Summon: `/function tce:give/chestler-pickup`
+Summon: `/function tce:summon/chestler-pickup`
 
 
 
@@ -103,4 +103,4 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 
 
 Item: `/function tce:give/sedan`<br>
-Summon: `/function tce:give/sedan`
+Summon: `/function tce:summon/sedan`
