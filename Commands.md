@@ -62,9 +62,20 @@ Get activeness status of TCE.<br>
 TCE gamerules (clickable)<br>
 ![](https://github.com/user-attachments/assets/c4658de4-c9fe-40e1-81fd-6ddbb8d61559)
 
-**dropCarItemToInventory**: Should item added to inventory or as an item entity when the Vehicle Relocator is used
+**dropCarItemToInventory**: Should item added to inventory or drop an item entity when the Vehicle Relocator is used
+
+**allowRelocatorWhileRiding**: Should Vehicle Relocator be able to use on vehicle while player is riding it
+
+**tceDisableConfirmation**: If true, `/function tce:off` command will have 2 layer confirmation 
+
+**useDynamicCollisonCheck**: This one cannot be changed, will get remove in later release
 
 
+**playerRotateWithVehicle**: (insanely buggy) Also turns player with the vehcile when it turn 
+
+**collisionCollideCollison**: (insanely buggy) collison node will act like a soild block to other collison
+
+**killNearDistance**: Kill distance of `/function tce:kill/near` in blocks 
 
 ## Help
 `/function tce:help`<br>
