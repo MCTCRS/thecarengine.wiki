@@ -53,7 +53,7 @@ run:  `/function tce:give/spray_can` OR<br>
 
 **Type:** Full Display Entitiy<br>
 This car has no dyable part.
-
+originally known as "chestler-v6"
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
 
 Item: `/function tce:give/chestler-lr`<br>
