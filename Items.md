@@ -15,6 +15,7 @@ The behavior of the Relocator is influenced by the following gamerules:
 
 **Obtaining the Vehicle Relocator**  
 run:  `/function tce:give/relocator` OR<br>
+
 <img src="https://github.com/user-attachments/assets/6d414c01-5370-4650-9840-135bdef4eaa9" width="300" style="image-rendering: pixelated;">
 
 
@@ -41,6 +42,7 @@ This item can be dyed to _any_ color using crafting table similar to leather arm
 
 **Obtaining the Spray Can**  
 run:  `/function tce:give/spray_can` OR<br>
+
 <img src="https://github.com/user-attachments/assets/0f226256-5c29-4670-8f41-6142b9ec7a10" width="300" style="image-rendering: pixelated;"><br>
 <img src="https://github.com/user-attachments/assets/e34f2901-20f5-4115-a34e-f1df1d9b995f" width="330" style="image-rendering: pixelated;">
 
@@ -53,8 +55,9 @@ run:  `/function tce:give/spray_can` OR<br>
 
 **Type:** Full Display Entitiy<br>
 **Added in:** 0.1-indev<br>
-This car has no dyable part.
-originally known as "Chestler-V6"
+This car has no dyable part.<br>
+
+Originally known as "Chestler-V6" and was changed in `0.6-indev`<br>
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
 
 Item: `/function tce:give/chestler-lr`<br>
@@ -82,7 +85,7 @@ Summon: `/function tce:summon/kangtumes90s`
 **Added in:** 0.6-indev<br>
 This car has 5 dyable parts (body, wheels)
 
-Originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
+Originally known as "Chestler Pickup" and was changed in `1.0.2-indev`<br>
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
 
 Item: `/function tce:give/pickup-double-cab`<br>
