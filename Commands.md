@@ -84,6 +84,9 @@ TCE gamerules (clickable)<br>
 ### killNearDistance
  Kill distance of `/function tce:kill/near` in blocks 
 
+### snapVehicleRotationRange
+  A positive number in degree, 0 by default, recommend not to go over 45, where the car would snap to quarderic angles 0, 90, 180, 270
+
 ## Help
 `/function tce:help`<br>
 Get some help
