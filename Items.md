@@ -52,6 +52,7 @@ run:  `/function tce:give/spray_can` OR<br>
 <img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;">
 
 **Type:** Full Display Entitiy<br>
+**Added In:** 0.1-indev<br>
 This car has no dyable part.
 originally known as "chestler-v6"
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
@@ -64,6 +65,7 @@ Summon: `/function tce:summon/chestler-lr`
 <img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;">
 
 **Type:** Full Display Entitiy<br>
+**Added In:** 0.5-indev<br>
 This car has no dyable part.
 
 Created by [Shillinggg](https://www.youtube.com/@shillinggg), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com).
@@ -77,6 +79,7 @@ Summon: `/function tce:summon/kangtumes90s`
 <img src="https://github.com/user-attachments/assets/acb951cf-2b89-4a25-9914-a2873c04d89a" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
+**Added In:** 0.6-indev<br>
 This car has 5 dyable parts (body, wheels)
 
 Originally known as "Chestler Pickup" and was changed in `1.0.2 indev`<br>
