@@ -18,7 +18,7 @@ This datapack adds _customizable_ vehicles to vanilla Minecraft. It is designed 
 # Installation
 **Step 1: Download the Datapack**
 
-[Download](modrinth.com/projects/tce) the latest TCE release.<br>
+[Download](https://modrinth.com/projects/tce) the latest TCE release.<br>
 You will receive a `.zip` file.
 
 **Step 2: Install the Datapack**
