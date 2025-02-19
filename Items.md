@@ -53,7 +53,7 @@ run:  `/function tce:give/spray_can` OR<br>
 ## Chestler-LR
 <img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;">
 
-**Type:** Full Display Entitiy<br>
+**Type:** Full Display Entity<br>
 **Added in:** 0.1-indev<br>
 This car has no dyable part.<br>
 
@@ -67,7 +67,7 @@ Summon: `/function tce:summon/chestler-lr`
 ## Kangtumes 90s
 <img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;">
 
-**Type:** Full Display Entitiy<br>
+**Type:** Full Display Entity<br>
 **Added in:** 0.5-indev<br>
 This car has no dyable part.
 
