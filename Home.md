@@ -9,11 +9,11 @@ Welcome to TCE (or The Car Engine, orignally (un)known as The's Car Engine)
 This datapack adds _customizable_ vehicles to vanilla Minecraft. It is designed to be _lightweight_ and multiplayer-friendly.
 
 # Features
- - 4 pre made cars (2 no RS, 2 with RS)
- - customizable (you can add your own car.)
- - dyable vehicle parts
- - multiplayer friendly
- - display entities vehicle
+ - Multiple pre made cars, both with RS and no RS
+ - Customizable (you can add your own car.)
+ - Dyable vehicle parts
+ - Multiplayer friendly
+ - Display entities vehicle
 
 # Installation
 **Step 1: Download the Datapack**
