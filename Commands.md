@@ -73,9 +73,6 @@ Allows the Vehicle Relocator to be used on a vehicle while the player is riding 
 ### `tceDisableConfirmation`
 If set to `true`, the `/function tce:off` command will require two confirmation steps before executing.
 
-### `useDynamicCollisionCheck`
-This setting cannot be changed and will be removed in a future update.
-
 ### `playerRotateWithVehicle` *(Experimental, buggy)*
 Makes the player rotate along with the vehicle when it turns.
 
