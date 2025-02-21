@@ -62,33 +62,34 @@ Get activeness status of TCE.<br>
 TCE gamerules (clickable)<br>
 ![](https://github.com/user-attachments/assets/c4658de4-c9fe-40e1-81fd-6ddbb8d61559)
 
-### dropCarItemToInventory
- Should item added to inventory or drop an item entity when the Vehicle Relocator is used
+## Configuration Options
 
-### allowRelocatorWhileRiding
- Should Vehicle Relocator be able to use on vehicle while player is riding it
+### `dropCarItemToInventory`
+Determines whether the item should be added to the inventory or dropped as an entity when using the Vehicle Relocator.
 
-### tceDisableConfirmation
- If true, `/function tce:off` command will have 2 layer confirmation 
+### `allowRelocatorWhileRiding`
+Allows the Vehicle Relocator to be used on a vehicle while the player is riding it.
 
-### useDynamicCollisonCheck
- This one cannot be changed, will get remove in later release
+### `tceDisableConfirmation`
+If set to `true`, the `/function tce:off` command will require two confirmation steps before executing.
 
+### `useDynamicCollisionCheck`
+This setting cannot be changed and will be removed in a future update.
 
-### playerRotateWithVehicle
- (insanely buggy) Also turns player with the vehcile when it turn 
+### `playerRotateWithVehicle` *(Experimental, buggy)*
+Makes the player rotate along with the vehicle when it turns.
 
-### collisionCollideCollison
- (insanely buggy) collison node will act like a soild block to other collison
+### `collisionCollideCollision` *(Experimental, buggy)*
+Collision nodes will behave like solid blocks when interacting with other collision nodes.
 
-### killNearDistance
- Kill distance of `/function tce:kill/near` in blocks 
+### `killNearDistance`
+Specifies the kill range (in blocks) for the `/function tce:kill/near` command.
 
-### snapVehicleRotationRange
-  A positive number in degree, 0 by default, recommend not to go over 45, where the car would snap to quarderic angles 0, 90, 180, 270
+### `snapVehicleRotationRange`
+A positive range in degrees, defaulting to `0`. Recommended not to exceed `45`. When set, the vehicle will attempt to snap its rotation to the nearest right angle (`0°`, `90°`, `180°`, or `270°`).
 
+ <img src="https://github.com/user-attachments/assets/e960c47c-6369-4b37-a83c-81a65f3628e7" width="300">
 
-  ![angles](https://github.com/user-attachments/assets/e960c47c-6369-4b37-a83c-81a65f3628e7)
 
 ## Help
 `/function tce:help`<br>
