@@ -85,6 +85,9 @@ Collision nodes will behave like solid blocks when interacting with other collis
 ### `killNearDistance`
 Specifies the kill range (in blocks) for the `/function tce:kill/near` command.
 
+### `unloadVehicleAfterTicks`
+Amount of ticks before vehicle unload after no inputs, defaulting to `100`.
+
 ### `snapVehicleRotationRange`
 A positive range in degrees, defaulting to `0`. Recommended not to exceed `45`. When set, the vehicle will attempt to snap its rotation to the nearest right angle (`0°`, `90°`, `180°`, or `270°`).
 
