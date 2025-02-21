@@ -25,7 +25,11 @@ You will receive a `.zip` file.
 
 Move the .zip file to your world's datapacks folder:
 `.minecraft/saves/Your_World/datapacks/`<br>
-Open Minecraft and run `/reload` to activate the datapack.
+Open world and run `/reload` to activate the datapack.
+
+If install correctly, this message will appear in chat when `/reload`<br>
+![tcedpload](https://github.com/user-attachments/assets/df6af168-c6f0-4279-8fd3-7c0d34169b09)
+
 
 **Step 3: Install the Resource Pack**
 
