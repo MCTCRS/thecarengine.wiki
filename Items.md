@@ -91,7 +91,7 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 Item: `/function tce:give/pickup-double-cab`<br>
 Summon: `/function tce:summon/pickup-double-cab`
 
-If that dosen't work for you, try:
+If that doesn't work for you, try:
 
 Item: `/function tce:give/chestler-pickup`<br>
 Summon: `/function tce:summon/chestler-pickup`
