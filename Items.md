@@ -109,7 +109,7 @@ Summon: `/function tce:summon/sedan`
 
 
 ## Pickup
-<img src="https://github.com/user-attachments/assets/8046557e-b6a6-4c15-b2fd-e7bf4f2e18da" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/a93a523e-6450-4a68-909a-173c62a7f203" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
 **Added in:** 1.2.1<br>
