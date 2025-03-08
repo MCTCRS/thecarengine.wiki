@@ -79,7 +79,7 @@ Summon: `/function tce:summon/kangtumes90s`
 
 
 ## Pickup (Double Cab)
-<img src="https://github.com/user-attachments/assets/acb951cf-2b89-4a25-9914-a2873c04d89a" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/06767fee-e396-467e-b4a1-359ec29a14b1" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
 **Added in:** 0.6-indev<br>
@@ -90,11 +90,6 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 
 Item: `/function tce:give/pickup-double-cab`<br>
 Summon: `/function tce:summon/pickup-double-cab`
-
-If that doesn't work for you, try:
-
-Item: `/function tce:give/chestler-pickup`<br>
-Summon: `/function tce:summon/chestler-pickup`
 
 
 
@@ -110,3 +105,17 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 
 Item: `/function tce:give/sedan`<br>
 Summon: `/function tce:summon/sedan`
+
+
+
+## Pickup
+<img src="https://github.com/user-attachments/assets/8046557e-b6a6-4c15-b2fd-e7bf4f2e18da" width="300" style="image-rendering: pixelated;">
+
+**Type:** Resource Pack<br>
+**Added in:** 1.2.0<br>
+This car has 5 dyable parts (body, wheels)
+
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net)
+
+Item: `/function tce:give/pickup`<br>
+Summon: `/function tce:summon/pickup`
