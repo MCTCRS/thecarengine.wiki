@@ -112,7 +112,7 @@ Summon: `/function tce:summon/sedan`
 <img src="https://github.com/user-attachments/assets/8046557e-b6a6-4c15-b2fd-e7bf4f2e18da" width="300" style="image-rendering: pixelated;">
 
 **Type:** Resource Pack<br>
-**Added in:** 1.2.0<br>
+**Added in:** 1.2.1<br>
 This car has 5 dyable parts (body, wheels)
 
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net)
