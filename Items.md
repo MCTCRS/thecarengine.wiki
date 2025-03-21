@@ -105,17 +105,3 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 
 Item: `/function tce:give/sedan`<br>
 Summon: `/function tce:summon/sedan`
-
-
-
-## Pickup
-<img src="https://github.com/user-attachments/assets/a93a523e-6450-4a68-909a-173c62a7f203" width="300" style="image-rendering: pixelated;">
-
-**Type:** Resource Pack<br>
-**Added in:** 1.2.1<br>
-This car has 5 dyable parts (body, wheels)
-
-Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net)
-
-Item: `/function tce:give/pickup`<br>
-Summon: `/function tce:summon/pickup`
