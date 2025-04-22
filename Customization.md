@@ -67,16 +67,16 @@ Example:
 summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.pivot"]}
 ```
 
-### `datapack.thescarengine.car.parts.turn_wheel`
-- passengers on this entity will 'turns' as the car turn, angle are corresponding to wheel_turn in car's settings
-Example:
-```mcfunction
-summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.turn_wheel"]}
-```
-
 ### `datapack.thescarengine.car.parts.wheel`
 - passengers on this entity will 'rotate' as the car moves, speed are corresponding to wheel_rot in vehicle's settings.
 - not require<br>
+Example:
+```mcfunction
+summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.wheel"]}
+```
+
+### `datapack.thescarengine.car.parts.turn_wheel`
+- passengers on this entity will 'turns' as the car turn, angle are corresponding to wheel_turn in car's settings
 Example:
 ```mcfunction
 summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.turn_wheel"]}
@@ -92,7 +92,7 @@ summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.tur
 
 Example:
 ```mcfunction
-summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.turn_wheel"]}
+summon minecraft:item_display ~ ~ ~ {Tags:["datapack.thescarengine.car.parts.collision"]}
 ```
 
 
