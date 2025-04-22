@@ -1,5 +1,5 @@
-TCE has several items came with it
-
+TCE has several items came with it<br>
+(List based on the latest version of TCE)
 
 # Non Vehicle Items
 ## Vehicle Relocator  
