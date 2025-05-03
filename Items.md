@@ -118,7 +118,7 @@ Summon: `/function tce:summon/kangtumes-90s`
 <img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;"><br>
 TMC is a fictional brand for generic, utilitarian style vehicles.
 
-## Pickup (Double Cab)
+### Pickup (Double Cab)
 <img src="https://github.com/user-attachments/assets/a1fe6866-1462-4616-b8b2-6aae9812c3c2" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
@@ -137,7 +137,7 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 Item: `/function tce:give/tmc-pickup_4door`<br>
 Summon: `/function tce:summon/tmc-pickup_4door`
 
-## Pickup
+### Pickup
 <img src="https://github.com/user-attachments/assets/a40db322-30e7-450c-a6b7-076f93b244eb" width="300" style="image-rendering: pixelated;"><br>
 
 
@@ -156,7 +156,7 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 Item: `/function tce:give/tmc-pickup`<br>
 Summon: `/function tce:summon/tmc-pickup`
 
-## Clarion
+### Clarion
 <img src="https://github.com/user-attachments/assets/b161dac3-afb6-462f-a0c1-3e3bd7d84b57" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
@@ -174,7 +174,7 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 Item: `/function tce:give/tmc-clarion`<br>
 Summon: `/function tce:summon/tmc-clarion`
 
-## Transbox
+### Transbox
 <img src="https://github.com/user-attachments/assets/e5532b62-10d9-4fab-a9ef-e6e864819b6d" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
