@@ -52,7 +52,8 @@ run:  `/function tce:give/spray_can` OR<br>
 # Vehicle Items (by brands)
 
 ## Chestler
-<img src="https://github.com/user-attachments/assets/367b1140-8193-4b32-ad6e-9ee6c361aff1" width="150" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/367b1140-8193-4b32-ad6e-9ee6c361aff1" width="150" style="image-rendering: pixelated;"><br>
+Chestler is a fictional brand for luxury, vintage style vehicles.
 
 ## Vehicles
 ### LR
@@ -94,6 +95,7 @@ Item: `/function tce:give/chestler-lr_rs`<br>
 Summon: `/function tce:summon/chestler-lr_rs`
 
 ## Kangtumes
+Kangtumes is a fictional brand for vintage, old style vehicles.
 
 ## Vehicles
 ### 90s
@@ -115,11 +117,12 @@ Item: `/function tce:give/kangtumes-90s`<br>
 Summon: `/function tce:summon/kangtumes-90s`
 
 ## TMC
-<img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;"><br>
+TMC is a fictional brand for generic, utilitarian style vehicles.
 
 ## Vehicles
 ### Pickup (Double Cab)
-<img src="https://github.com/user-attachments/assets/06767fee-e396-467e-b4a1-359ec29a14b1" width="300" style="image-rendering: pixelated;"><br>
+<img src="https://github.com/user-attachments/assets/a1fe6866-1462-4616-b8b2-6aae9812c3c2" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
 |:---------------------:|:---------------------:|
@@ -138,7 +141,8 @@ Item: `/function tce:give/tmc-pickup_4door`<br>
 Summon: `/function tce:summon/tmc-pickup_4door`
 
 ## Pickup
-<img src="https://github.com/user-attachments/assets/a93a523e-6450-4a68-909a-173c62a7f203" width="300" style="image-rendering: pixelated;"><br>
+<img src="https://github.com/user-attachments/assets/a40db322-30e7-450c-a6b7-076f93b244eb" width="300" style="image-rendering: pixelated;"><br>
+
 
 | Vehicle Info         |              |
 |:---------------------:|:---------------------:|
@@ -156,7 +160,7 @@ Item: `/function tce:give/tmc-pickup`<br>
 Summon: `/function tce:summon/tmc-pickup`
 
 ## Clarion
-<img src="https://github.com/user-attachments/assets/229a7e64-af4f-46fa-8a24-f4dd8b410d12" width="300" style="image-rendering: pixelated;"><br>
+<img src="https://github.com/user-attachments/assets/b161dac3-afb6-462f-a0c1-3e3bd7d84b57" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
 |:---------------------:|:---------------------:|
