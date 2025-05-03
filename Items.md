@@ -118,7 +118,7 @@ Summon: `/function tce:summon/kangtumes-90s`
 <img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;"><br>
 TMC is a fictional brand for generic, utilitarian style vehicles.
 
-### Pickup (Double Cab)
+## Pickup (Double Cab)
 <img src="https://github.com/user-attachments/assets/a1fe6866-1462-4616-b8b2-6aae9812c3c2" width="300" style="image-rendering: pixelated;"><br>
 
 | Vehicle Info         |              |
