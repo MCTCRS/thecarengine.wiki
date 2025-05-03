@@ -49,13 +49,24 @@ run:  `/function tce:give/spray_can` OR<br>
 
 
 
-# Vehicle Items
-## Chestler-LR
-<img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;">
+# Vehicle Items (by brands)
 
-**Type:** Full Display Entity<br>
-**Added in:** 0.1-indev<br>
-This car has no dyable part.<br>
+## Chestler
+<img src="https://github.com/user-attachments/assets/367b1140-8193-4b32-ad6e-9ee6c361aff1" width="150" style="image-rendering: pixelated;">
+
+## Vehicles
+### LR
+<img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;"><br>
+
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Display Entites      |
+| Added in           | 0.1-indev           |
+| Brand        | Chestler      |
+| Type        | Convertible    |
+| Dyeable Parts          | -              |
+| Top Speed | 180km/h |
+| No. of Seats           | 3             |
 
 Originally known as "Chestler-V6" and was changed in `0.6-indev`<br>
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com), It is the **first** proper car created and ridable using TCE
@@ -63,45 +74,119 @@ Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA
 Item: `/function tce:give/chestler-lr`<br>
 Summon: `/function tce:summon/chestler-lr`
 
+### LR (New)
 
-## Kangtumes 90s
-<img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;">
+<img src="https://github.com/user-attachments/assets/1c3e50f4-0bed-4289-93b4-e94162284a63" width="300" style="image-rendering: pixelated;"><br>
 
-**Type:** Full Display Entity<br>
-**Added in:** 0.5-indev<br>
-This car has no dyable part.
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Resource Pack      |
+| Added in           | 1.2.1           |
+| Brand        | Chestler      |
+| Type        | Convertible    |
+| Dyeable Parts          | 5 (Body, Wheels)              |
+| Top Speed | 180km/h |
+| No. of Seats           | 4             |
+
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net)
+
+Item: `/function tce:give/chestler-lr_rs`<br>
+Summon: `/function tce:summon/chestler-lr_rs`
+
+## Kangtumes
+
+## Vehicles
+### 90s
+<img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;"><br>
+
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Display Entites      |
+| Added in           | 0.5-indev           |
+| Brand        | Kangtumes      |
+| Type        | Single-Seater    |
+| Dyeable Parts          | -              |
+| Top Speed | 100km/h |
+| No. of Seats           | 1             |
 
 Created by [Shillinggg](https://www.youtube.com/@shillinggg), a TCE Team member, mainly using [Axiom](https://axiom.moulberry.com).
 
-Item: `/function tce:give/kangtumes90s`<br>
-Summon: `/function tce:summon/kangtumes90s`
+Item: `/function tce:give/kangtumes-90s`<br>
+Summon: `/function tce:summon/kangtumes-90s`
 
+## TMC
+<img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;">
 
+## Vehicles
+### Pickup (Double Cab)
+<img src="https://github.com/user-attachments/assets/06767fee-e396-467e-b4a1-359ec29a14b1" width="300" style="image-rendering: pixelated;"><br>
 
-## Pickup (Double Cab)
-<img src="https://github.com/user-attachments/assets/06767fee-e396-467e-b4a1-359ec29a14b1" width="300" style="image-rendering: pixelated;">
-
-**Type:** Resource Pack<br>
-**Added in:** 0.6-indev<br>
-This car has 5 dyable parts (body, wheels)
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Resource Pack      |
+| Added in           | 0.6-indev           |
+| Brand        | TMC      |
+| Type        | Pickup    |
+| Dyeable Parts          | 5 (Body, Wheels)             |
+| Top Speed | 155km/h |
+| No. of Seats           | 6             |
 
 Originally known as "Chestler Pickup" and was changed in `1.0.2-indev`<br>
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net), It is the first car created using resource pack.
 
-Item: `/function tce:give/pickup-double-cab`<br>
-Summon: `/function tce:summon/pickup-double-cab`
+Item: `/function tce:give/tmc-pickup_4door`<br>
+Summon: `/function tce:summon/tmc-pickup_4door`
 
+## Pickup
+<img src="https://github.com/user-attachments/assets/a93a523e-6450-4a68-909a-173c62a7f203" width="300" style="image-rendering: pixelated;"><br>
 
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Resource Pack      |
+| Added in           | 1.2.1           |
+| Brand        | TMC      |
+| Type        | Pickup    |
+| Dyeable Parts          | 5 (Body, Wheels)             |
+| Top Speed | 155km/h |
+| No. of Seats           | 7             |
 
-## Sedan
-<img src="https://github.com/user-attachments/assets/229a7e64-af4f-46fa-8a24-f4dd8b410d12" width="300" style="image-rendering: pixelated;">
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net)
 
-**Type:** Resource Pack<br>
-**Added in:** 1.0.5-indev<br>
-This car has 5 dyable parts (body, wheels)
+Item: `/function tce:give/tmc-pickup`<br>
+Summon: `/function tce:summon/tmc-pickup`
+
+## Clarion
+<img src="https://github.com/user-attachments/assets/229a7e64-af4f-46fa-8a24-f4dd8b410d12" width="300" style="image-rendering: pixelated;"><br>
+
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Resource Pack      |
+| Added in           | 1.0.5-indev           |
+| Brand        | TMC      |
+| Type        | Sedan    |
+| Dyeable Parts          | 5 (Body, Wheels)             |
+| Top Speed | 160km/h |
+| No. of Seats           | 4             |
 
 Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net).
 
+Item: `/function tce:give/tmc-clarion`<br>
+Summon: `/function tce:summon/tmc-clarion`
 
-Item: `/function tce:give/sedan`<br>
-Summon: `/function tce:summon/sedan`
+## Transbox
+<img src="https://github.com/user-attachments/assets/e5532b62-10d9-4fab-a9ef-e6e864819b6d" width="300" style="image-rendering: pixelated;"><br>
+
+| Vehicle Info         |              |
+|:---------------------:|:---------------------:|
+| Type         | Resource Pack      |
+| Added in           | 1.2.1           |
+| Brand        | TMC      |
+| Type        | Van    |
+| Dyeable Parts          | 5 (Body, Wheels)             |
+| Top Speed | 145km/h |
+| No. of Seats           | 6             |
+
+Created by [melonapple](https://www.youtube.com/channel/UCybUc1Wnr938-cnUk85hHFA) using [BlockBench](https://www.blockbench.net).
+
+Item: `/function tce:give/tmc-transbox`<br>
+Summon: `/function tce:summon/tmc-transbox`
