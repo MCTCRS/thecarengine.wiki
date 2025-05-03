@@ -55,7 +55,6 @@ run:  `/function tce:give/spray_can` OR<br>
 <img src="https://github.com/user-attachments/assets/367b1140-8193-4b32-ad6e-9ee6c361aff1" width="150" style="image-rendering: pixelated;"><br>
 Chestler is a fictional brand for luxury, vintage style vehicles.
 
-## Vehicles
 ### LR
 <img src="https://github.com/user-attachments/assets/102a7eae-cdcc-4a71-8df1-b8e471b5e899" width="300" style="image-rendering: pixelated;"><br>
 
@@ -97,7 +96,6 @@ Summon: `/function tce:summon/chestler-lr_rs`
 ## Kangtumes
 Kangtumes is a fictional brand for vintage, old style vehicles.
 
-## Vehicles
 ### 90s
 <img src="https://github.com/user-attachments/assets/739a43ba-033a-40d6-84b7-e6b92889227c" width="300" style="image-rendering: pixelated;"><br>
 
@@ -120,7 +118,6 @@ Summon: `/function tce:summon/kangtumes-90s`
 <img src="https://github.com/user-attachments/assets/15bf7cfb-377c-4803-af95-b38cb599257d" width="150" style="image-rendering: pixelated;"><br>
 TMC is a fictional brand for generic, utilitarian style vehicles.
 
-## Vehicles
 ### Pickup (Double Cab)
 <img src="https://github.com/user-attachments/assets/a1fe6866-1462-4616-b8b2-6aae9812c3c2" width="300" style="image-rendering: pixelated;"><br>
 
